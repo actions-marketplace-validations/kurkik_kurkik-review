@@ -119,6 +119,10 @@ jobs:
   the file is named in a note. Import aliases are not followed.
 - **No type resolution across libraries**: a send is recognised by its receiver's declared type, so a template reached
   through an untyped factory or a `var` is missed.
+- **Several services in one repository** (each with its own configuration): a scan of the whole repository does not keep
+  them apart. A `${...}` placeholder, or a constant in a class that every service has, takes one service's value, and
+  classes of the same name are not told apart, so some flows are reported that do not exist. Scanning one service at a
+  time (`-p services/<name>`) gets the names right, but leaves shared libraries out.
 - **Call chains**: up to 5 hops. A hop through an interface is marked *inferred*.
 - **FastStream**: brokers and routers must be module-level assignments, and class-based handlers are not read.
 - **FastStream, duplicate Kafka group id**: reported for Spring only.
