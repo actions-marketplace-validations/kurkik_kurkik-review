@@ -1,10 +1,13 @@
 # Kurkik Review License
 
+Version 1.1, effective 28 December 2026
+
 Copyright (c) 2026 Pavel Bodiachevskii. All rights reserved.
 
 This license covers Kurkik Review: the `kurkikr` program, its GitHub Action, its skills and its documentation (the
 "Software"). It is proprietary software. Everything this license does not grant stays reserved. By installing or using
-the Software you agree to this license.
+the Software you agree to this license and to the [Kurkik Terms of Use](https://kurkik.pavelon.dev/terms/) (the
+"Terms"). If the two conflict, the Terms prevail.
 
 1. **Use.** You may install and use the Software while you hold a valid Kurkik Review or All Products Pack license key,
    including a trial one, on the terms it was sold or given on.
@@ -26,9 +29,14 @@ the Software you agree to this license.
    It analyses source code and can miss a problem or report one that is not there. You use it at your own risk and stay
    responsible for your code, your systems and the decisions you take on its results.
 
-6. **No liability.** To the extent the law allows, the author is not liable for any loss or damage, direct, indirect,
+6. **Liability.** To the extent the law allows, the author is not liable for any loss or damage, direct, indirect,
    incidental, special or consequential, including lost profits, lost data, downtime or claims of others, arising from
-   the Software or its use, even if told that such loss was possible.
+   the Software or its use, even if told that such loss was possible. If the author is held liable anyway, the total
+   liability is limited as the Terms say: the greater of USD 50 and what you paid for Kurkik in the twelve months before
+   the event. Nothing here limits liability, or takes away a consumer right, that the law does not allow to be limited.
 
-7. **Ending.** This license ends at once if you break it. You must then stop using the Software. Sections 3 to 6 stay
-   in force.
+7. **Ending.** This license ends at once if you break it, or if your purchase is refunded or charged back. You must then
+   stop using the Software. Sections 3 to 6 and 8 stay in force.
+
+8. **Law.** The laws of the Republic of Armenia govern this license, and the courts of Yerevan have jurisdiction, as the
+   Terms describe. Consumers keep the protection of the mandatory laws where they live.
