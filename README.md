@@ -70,6 +70,19 @@ kurkikr diff --base origin/main  # what a change adds, removes or changes
 kurkikr mcp                      # the same for AI agents, over MCP
 ```
 
+### Claude Code plugin
+
+The plugin adds the Kurkik Review skill and MCP server to Claude Code. It runs the `kurkikr` command on your `PATH`, so
+[install Kurkik Review](#install) first and [set your license key](#license). Then, inside Claude Code:
+
+```text
+/plugin marketplace add kurkik/kurkik-review
+/plugin install kurkikr@kurkik-review
+```
+
+Restart Claude Code, or run `/reload-plugins`. If you added the MCP server by hand before, remove it with
+`claude mcp remove kurkikr`, so it is not set up twice.
+
 On GitHub, on every pull request:
 
 ```yaml
