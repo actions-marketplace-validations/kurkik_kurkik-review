@@ -1,0 +1,14 @@
+{
+  "name": "kurkik-review",
+  "description": "Kurkik Review: messaging APIs, topology and configuration mistakes from Spring and FastStream source code. Paid, needs a license key",
+  "owner": {
+    "name": "Pavel Bodiachevskii"
+  },
+  "plugins": [
+    {
+      "name": "kurkikr",
+      "source": "./",
+      "description": "Kurkik Review: messaging APIs, topology and configuration mistakes from Spring and FastStream source code. Paid, needs a license key"
+    }
+  ]
+}

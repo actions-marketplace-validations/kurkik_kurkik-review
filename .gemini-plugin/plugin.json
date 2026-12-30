@@ -1,0 +1,22 @@
+{
+  "name": "kurkikr",
+  "displayName": "Kurkik Review",
+  "description": "Kurkik Review: messaging APIs, topology and configuration mistakes from Spring and FastStream source code. Paid, needs a license key",
+  "version": "1.0.0-eap.1",
+  "author": {
+    "name": "Pavel Bodiachevskii"
+  },
+  "homepage": "https://kurkik.pavelon.dev/review/",
+  "repository": "https://github.com/kurkik/kurkik-review",
+  "skills": [
+    "./skills/kurkikr/SKILL.md"
+  ],
+  "mcpServers": {
+    "kurkikr": {
+      "command": "kurkikr",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
