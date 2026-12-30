@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kurkikr": {
+      "command": "kurkikr",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
