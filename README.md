@@ -1,6 +1,8 @@
-<a href="https://kurkik.pavelon.dev/review/">
-  <img src="docs/og-review.png" alt="Kurkik Review: catch API drift before your consumers do" width="100%">
-</a>
+<p align="center">
+  <a href="https://kurkik.pavelon.dev/review/">
+    <img src="docs/og-review.png" alt="Kurkik Review: catch API drift before your consumers do" width="838px" height="440px">
+  </a>
+</p>
 
 `kurkikr` reads a project's messaging code and tells you, without an IDE, broker or build:
 
